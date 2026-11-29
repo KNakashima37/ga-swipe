@@ -2931,52 +2931,5 @@
     "pdf_url": "https://arxiv.org/pdf/2611.29181",
     "abstract_ja": "",
     "title_ja": "遠方かつ赤化度の高い星団の同定：塵に覆われた銀河円盤内の486個の散開星団および候補天体"
-  },
-  {
-    "id": "2611.28969",
-    "version": "v1",
-    "title": "Validating Gaia DR3 Astrometric Accelerations with Close Visual Binaries",
-    "abstract": "We validate a subset of the astrometric accelerations reported in Gaia DR3 non-single-star solutions by their consistency with the gravitational pull of known, resolved companions. Cross-matching 338,215 DR3 acceleration solutions against the Washington Double Star (WDS) catalog of visual binaries yields 2,466 unique pairs within 2\". For each pair we compare the measured acceleration with alpha_max, the Newtonian bound on the acceleration the companion can impart on the Gaia-tracked photocenter. For 98.1% of the pairs the measured acceleration exceeds this bound by more than a factor of 10, so the cataloged companion cannot be responsible and the perturber must be a closer, unresolved one. The remaining 45 plausible wide binaries are close pairs at the WDS resolution limit. We fit orbits with an updated orvara, extended to accept the DR3 acceleration and jerk coefficients as direct constraints and released with htof as part of this work. The fits converge for 16 of the 45 and one boundary case, the rest having too few resolved measures or a perturber other than the cataloged pair, and 13 of the 17 carry enough data to test the coefficients. Eleven of the 13 statistically accommodate the reported accelerations, for seven- and nine-parameter solutions alike, and the dynamical companion masses agree with the photometric estimates where the photocenter conversion is well determined. Independently of the fits, 33 of the 43 plausible systems with a usable position angle (77%) have the acceleration directed within 45 degrees of the primary-companion axis, against 50% for a control sample: DR3's measured accelerations point in the directions of the cataloged companions.",
-    "authors": [
-      "Qier An",
-      "Timothy D. Brandt"
-    ],
-    "primary": "astro-ph.SR",
-    "cross": [
-      "astro-ph.EP",
-      "astro-ph.GA",
-      "astro-ph.IM"
-    ],
-    "comment": "26 pages, 8 figures, 4 tables. Submitted to AJ",
-    "published": "2026-11-21",
-    "updated": "2026-11-21",
-    "abs_url": "https://arxiv.org/abs/2611.28969",
-    "pdf_url": "https://arxiv.org/pdf/2611.28969",
-    "abstract_ja": "",
-    "title_ja": "近接視双星を用いたガイアDR3の天体測位加速度の検証"
-  },
-  {
-    "id": "2611.28537",
-    "version": "v1",
-    "title": "Time-variable tertiary mass transfer in hierarchical triple systems",
-    "abstract": "Most stars in the field are part of binary, triple, or higher-order systems, which we primarily observe in hierarchical configurations that allow long-term stability. Over long timescales, hierarchical triple systems interact primarily through gravitational dynamics, but more complex interactions arise when stellar evolution drives mass transfer. In this paper, we study tertiary mass transfer in hierarchical triple systems using three-dimensional hydrodynamic simulations. We find that the finite separation of the inner binary produces oscillations in the Roche potential that critically alter both the donor star's variability and its mean mass-loss rate. For compact inner binaries, the mass-loss rate approaches that of a single accretor, while at larger separations the orbit-averaged mass-loss rate increases steeply, approximately as $\\langle \\dot{M}_d\\rangle \\propto \\langle \\dot{M}_{d,0}\\rangle (1+C a_b^{6.1 \\pm 0.9})$. For the $γ= 5/3$ polytropic donor considered here, this scaling is consistent with the nonlinear response of Roche-lobe overflow to the leading quadrupolar perturbation of the inner-binary potential, which scales as $δΦ_2 \\propto a_b^2$. We also examine the donor's response to periodic forcing from the inner binary and find a transition between individual and collaborative accretion that determines whether the transferred material can form and sustain a circumbinary disk. Our results show that the finite separation of the inner binary can strongly regulate both the rate and fate of tertiary mass transfer, constraining a poorly understood phase of hierarchical triple evolution.",
-    "authors": [
-      "Alejandra Rosselli-Calderon",
-      "Morgan MacLeod",
-      "Enrico Ramirez-Ruiz"
-    ],
-    "primary": "astro-ph.SR",
-    "cross": [
-      "astro-ph.EP",
-      "astro-ph.GA",
-      "astro-ph.HE"
-    ],
-    "comment": "",
-    "published": "2026-11-21",
-    "updated": "2026-11-21",
-    "abs_url": "https://arxiv.org/abs/2611.28537",
-    "pdf_url": "https://arxiv.org/pdf/2611.28537",
-    "abstract_ja": "",
-    "title_ja": "階層的三元系における時間依存性を持つ三次元物質移動"
   }
 ]
