@@ -1215,45 +1215,6 @@
     "title_ja": "空洞中心距離が銀河の進化に及ぼす影響"
   },
   {
-    "id": "2612.15664",
-    "version": "v1",
-    "title": "A cold gas pocket enriched by early massive stars in the outskirts of a massive halo",
-    "abstract": "Theory predicts that cold gas in galaxy outskirts can host metal-poor massive-star formation and preserve its chemical signatures, but direct observations remain scarce. We identify cold gas traced by neutral carbon at $z=1.5441$ toward quasar J1341+1852, when the Universe was about four billion years old. The absorber has $\\log N_{\\rm HI}=18.24\\pm0.06$ and the lowest measured neutral-hydrogen and metal column densities in a sample of 66 neutral-carbon systems. The sample was selected from 41,696 SDSS quasar spectra. ALMA detects a gas-rich galaxy with a stellar mass of approximately $2\\times10^{11}\\,M_\\odot$ at a projected separation of 156 kpc. Gas models favor dense gas below 100~K, predict molecular hydrogen, and require additional warmer ionized material to account for the higher ions. High-resolution Magellan/MIKE spectroscopy gives integrated silicon-to-oxygen and carbon-to-oxygen ratios approximately three and two times solar, respectively, at an oxygen abundance below one-quarter solar. The silicon enhancement persists in the central component and under the tested dust-depletion prescriptions. Solar relative abundances fail to reproduce the tested cold-phase silicon and aluminum diagnostics. Comparisons with stellar yields and stochastic enrichment models are consistent with enrichment by a few massive stars, potentially including core-collapse supernovae and hypernovae from metal-free progenitors. None of one million TNG50-1/SALSA mock sightlines reproduces the complete absorber. This system identifies very cold, potentially molecular halo gas as a candidate reservoir of massive-star enrichment signatures well after reionization and provides a benchmark for modelling small-scale circumgalactic structure.",
-    "authors": [
-      "Siwei Zou",
-      "Louise Welsh",
-      "Pasquier Noterdaeme",
-      "Dylan Nelson",
-      "Patrick Petitjean",
-      "Manuel Aravena",
-      "Zhi-Yu Zhang",
-      "Valentina D'Odorico",
-      "Naoki Yoshida",
-      "Françoise Combes",
-      "Xiaohui Fan",
-      "Zheng Cai",
-      "Roberto Assef",
-      "Cédric Ledoux",
-      "Sebastián López",
-      "Pierre Cox",
-      "Claude-André Faucher-Giguère",
-      "Rodrigo Herrera-Camus",
-      "Yunjing Wu",
-      "Linhua Jiang",
-      "Toru Misawa",
-      "Kseniia Telikova"
-    ],
-    "primary": "astro-ph.GA",
-    "cross": [],
-    "comment": "17 pages, 6 figures, 1 table in the main text, submitted",
-    "published": "2026-12-09",
-    "updated": "2026-12-09",
-    "abs_url": "https://arxiv.org/abs/2612.15664",
-    "pdf_url": "https://arxiv.org/pdf/2612.15664",
-    "abstract_ja": "",
-    "title_ja": "大質量ハローの外縁部にある、初期の大質量星によって富化された冷たいガスのポケット"
-  },
-  {
     "id": "2612.15663",
     "version": "v1",
     "title": "The MOND research program: A white paper on status and prospects",
@@ -1400,6 +1361,45 @@
     "pdf_url": "https://arxiv.org/pdf/2612.15663",
     "abstract_ja": "",
     "title_ja": "MOND研究プログラム：現状と展望に関する白書"
+  },
+  {
+    "id": "2612.15664",
+    "version": "v1",
+    "title": "A cold gas pocket enriched by early massive stars in the outskirts of a massive halo",
+    "abstract": "Theory predicts that cold gas in galaxy outskirts can host metal-poor massive-star formation and preserve its chemical signatures, but direct observations remain scarce. We identify cold gas traced by neutral carbon at $z=1.5441$ toward quasar J1341+1852, when the Universe was about four billion years old. The absorber has $\\log N_{\\rm HI}=18.24\\pm0.06$ and the lowest measured neutral-hydrogen and metal column densities in a sample of 66 neutral-carbon systems. The sample was selected from 41,696 SDSS quasar spectra. ALMA detects a gas-rich galaxy with a stellar mass of approximately $2\\times10^{11}\\,M_\\odot$ at a projected separation of 156 kpc. Gas models favor dense gas below 100~K, predict molecular hydrogen, and require additional warmer ionized material to account for the higher ions. High-resolution Magellan/MIKE spectroscopy gives integrated silicon-to-oxygen and carbon-to-oxygen ratios approximately three and two times solar, respectively, at an oxygen abundance below one-quarter solar. The silicon enhancement persists in the central component and under the tested dust-depletion prescriptions. Solar relative abundances fail to reproduce the tested cold-phase silicon and aluminum diagnostics. Comparisons with stellar yields and stochastic enrichment models are consistent with enrichment by a few massive stars, potentially including core-collapse supernovae and hypernovae from metal-free progenitors. None of one million TNG50-1/SALSA mock sightlines reproduces the complete absorber. This system identifies very cold, potentially molecular halo gas as a candidate reservoir of massive-star enrichment signatures well after reionization and provides a benchmark for modelling small-scale circumgalactic structure.",
+    "authors": [
+      "Siwei Zou",
+      "Louise Welsh",
+      "Pasquier Noterdaeme",
+      "Dylan Nelson",
+      "Patrick Petitjean",
+      "Manuel Aravena",
+      "Zhi-Yu Zhang",
+      "Valentina D'Odorico",
+      "Naoki Yoshida",
+      "Françoise Combes",
+      "Xiaohui Fan",
+      "Zheng Cai",
+      "Roberto Assef",
+      "Cédric Ledoux",
+      "Sebastián López",
+      "Pierre Cox",
+      "Claude-André Faucher-Giguère",
+      "Rodrigo Herrera-Camus",
+      "Yunjing Wu",
+      "Linhua Jiang",
+      "Toru Misawa",
+      "Kseniia Telikova"
+    ],
+    "primary": "astro-ph.GA",
+    "cross": [],
+    "comment": "17 pages, 6 figures, 1 table in the main text, submitted",
+    "published": "2026-12-09",
+    "updated": "2026-12-09",
+    "abs_url": "https://arxiv.org/abs/2612.15664",
+    "pdf_url": "https://arxiv.org/pdf/2612.15664",
+    "abstract_ja": "",
+    "title_ja": "大質量ハローの外縁部にある、初期の大質量星によって富化された冷たいガスのポケット"
   },
   {
     "id": "2612.15649",
@@ -5468,276 +5468,5 @@
     "pdf_url": "https://arxiv.org/pdf/2612.09689",
     "abstract_ja": "",
     "title_ja": "宇宙空間における特定の芳香族分子の電子吸収スペクトルについて"
-  },
-  {
-    "id": "2612.09424",
-    "version": "v1",
-    "title": "Unveiling the Quenching Mode of Dwarf Galaxies Beyond Redshift z = 1 with JWST Image Stacking",
-    "abstract": "Recent JWST observations have revealed that dwarf galaxies start to cease star formation at redshifts z > 1, yet the quenching process remains unclear. In this study, we selected a large sample of 3405 dwarf galaxies with stellar masses below $10^{9.5}\\,M_\\odot$ and redshifts ranging from 1.0 to 1.5 across all five CANDELS fields. By utilizing multi-wavelength imaging data from both JWST and HST, we examined the growth patterns and modes of star formation quenching in dwarf galaxies during the cosmic noon era. Based on their specific star formation rates (sSFR), we categorized the sample into three subgroups: star-forming dwarf galaxies below and above the star formation main sequence (SFMS), and quiescent dwarf galaxies. To analyze the UVJ color profiles of these three subgroups of dwarf galaxies, we applied the image stacking technique. This method improves the signal-to-noise ratio and extends the color profiles to the outer regions of the galaxies. Our results show that these galaxies generally exhibit nearly flat stacked color profiles, suggesting that, on average, their growth and star formation quenching patterns are self-similar, differing from those previously observed in dwarf galaxies at lower redshifts. We further discuss the potential roles of internal and external physical processes in the star formation quenching of dwarf galaxies during the cosmic noon period.",
-    "authors": [
-      "Yubin Li",
-      "Nan Li",
-      "Fengshan Liu",
-      "Jirong Mao",
-      "Qifan Cui",
-      "Jian Ren",
-      "Pinsong Zhao",
-      "Hao Mo",
-      "Qi Song",
-      "Xin Zhang"
-    ],
-    "primary": "astro-ph.GA",
-    "cross": [],
-    "comment": "18 pages, 13 figures; published by RAA at 2025 May 9",
-    "published": "2026-12-06",
-    "updated": "2026-12-06",
-    "abs_url": "https://arxiv.org/abs/2612.09424",
-    "pdf_url": "https://arxiv.org/pdf/2612.09424",
-    "abstract_ja": "",
-    "title_ja": "JWSTによる画像スタック解析を用いた、赤方偏移 z = 1 を超える矮小銀河の消光メカニズムの解明"
-  },
-  {
-    "id": "2612.09353",
-    "version": "v1",
-    "title": "Introducing Diffsky: A Differentiable Model of the Galaxy-Halo Connection",
-    "abstract": "We present Diffsky, a differentiable forward model of the spectral energy distributions (SEDs) of cosmological populations of galaxies. Diffsky is a parametric model for the probabilistic galaxy-halo connection, $P(θ_{\\rm gal}\\vertθ_{\\rm halo})$: the probability that a dark matter halo with properties $θ_{\\rm halo}$ hosts a galaxy with properties $θ_{\\rm gal}.$ In this paper, we introduce the Diffsky model, and we describe our framework for optimization and inference using COSMOS and SDSS as example datasets. We also present our methodology for creating synthetic galaxy catalogs; Diffsky can produce mock galaxy catalogs by either populating the merger trees of a cosmological N-body simulation, or by populating a synthetic halo lightcone generated on-the-fly. Our differentiable implementation in JAX facilitates the use of gradient-based techniques for optimization and inference; our publicly available source code can leverage contemporary GPU supercomputing architectures to make predictions for large galaxy populations in parallel. Diffsky has been formulated to enable joint, multi-wavelength analyses of multiple galaxy surveys at once, including cross-correlations. We conclude with an overview of future applications of our model, including mock catalog production for a wide range of cosmology surveys, as well as cosmological parameter inference from the nonlinear regime.",
-    "authors": [
-      "Gillian D. Beltz-Mohrmann",
-      "Andrew P. Hearin",
-      "Alex Alarcon",
-      "Matthew R. Becker",
-      "Peter Behroozi",
-      "Andrew Benson",
-      "Michael Buehlmann",
-      "Suchetha Cooray",
-      "Patricia Larsen",
-      "Kaustav Mitra",
-      "Alan Pearl",
-      "Natália V. N. Rodrigues",
-      "Patrick Wells",
-      "Enia Xhakaj",
-      "Georgios Zacharegkas",
-      "Kumail Zaidi"
-    ],
-    "primary": "astro-ph.GA",
-    "cross": [
-      "astro-ph.CO"
-    ],
-    "comment": "18 pages plus appendices, 8 figures; submitted to OJA",
-    "published": "2026-12-06",
-    "updated": "2026-12-06",
-    "abs_url": "https://arxiv.org/abs/2612.09353",
-    "pdf_url": "https://arxiv.org/pdf/2612.09353",
-    "abstract_ja": "",
-    "title_ja": "Diffskyのご紹介：銀河とハローの関連性を表す微分可能なモデル"
-  },
-  {
-    "id": "2612.09223",
-    "version": "v1",
-    "title": "Seen and Heard: The intrinsic populations of Gaia and LIGO-Virgo-KAGRA black holes",
-    "abstract": "Gaia DR4 has revealed a catalog of black holes in binaries with luminous companions. We infer the mass, period, and eccentricity distributions of astrometrically detected black holes using a hierarchical Bayesian analysis correcting for Gaia selection effects. We find that Gaia black hole binaries favor longer orbital periods than a flat-in-log period distribution, as well as a uniform eccentricity distribution. We compare the mass distribution of Gaia black holes with the black holes detected in binary mergers by the LIGO-Virgo-KAGRA detector network. Despite their different binary evolution histories, we find a striking similarity between the two mass distributions, which display a global maximum around black hole masses of $10\\,M_\\odot$ and a tentative secondary maximum around $30\\,M_\\odot$. Our findings suggest that Gaia and LVK's black hole masses are predominantly shaped by stellar interior physics, metallicity, and/or core-collapse physics, with binary processes and hierarchical mergers only affecting the mass distribution marginally.",
-    "authors": [
-      "Aditya Vijaykumar",
-      "Katelyn Breivik",
-      "Amanda M. Farah",
-      "Maya Fishbach",
-      "Tom Wagg",
-      "Michael Zevin",
-      "Duncan B. Maclean",
-      "Carl L. Rodriguez",
-      "Soumendra Kishore Roy",
-      "Daniel E. Holz"
-    ],
-    "primary": "astro-ph.SR",
-    "cross": [
-      "astro-ph.GA",
-      "astro-ph.HE"
-    ],
-    "comment": "Comments welcome!",
-    "published": "2026-12-05",
-    "updated": "2026-12-05",
-    "abs_url": "https://arxiv.org/abs/2612.09223",
-    "pdf_url": "https://arxiv.org/pdf/2612.09223",
-    "abstract_ja": "",
-    "title_ja": "「Seen and Heard」：ガイアおよびLIGO-Virgo-KAGRAが観測したブラックホールの固有集団"
-  },
-  {
-    "id": "2612.09156",
-    "version": "v1",
-    "title": "Origin and evolution of galactic magnetic fields",
-    "abstract": "Magnetic fields are central to gamma-ray astronomy: they regulate the acceleration, confinement, and cooling of the relativistic particles that produce gamma rays. In these proceedings, I review the origin and evolution of galactic magnetic fields. After summarizing how these fields are observed and modeled, I discuss seed fields, including constraints on fields in cosmic voids from gamma-ray observations of blazars, and show why amplifying seed fields by gravitational compression or differential rotation alone cannot explain the observed fields. Instead, galactic dynamos convert kinetic energy of turbulence and differential rotation to amplify and organize magnetic fields. I discuss both small-scale and large-scale dynamos, highlight recent results from analytical theory and numerical simulations, and compare the theory with observational benchmarks.",
-    "authors": [
-      "Jennifer Schober"
-    ],
-    "primary": "astro-ph.GA",
-    "cross": [],
-    "comment": "8 pages, 4 figures; proceedings for a plenary talk at the 9th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy",
-    "published": "2026-12-05",
-    "updated": "2026-12-05",
-    "abs_url": "https://arxiv.org/abs/2612.09156",
-    "pdf_url": "https://arxiv.org/pdf/2612.09156",
-    "abstract_ja": "",
-    "title_ja": "銀河磁場の起源と進化"
-  },
-  {
-    "id": "2612.09129",
-    "version": "v1",
-    "title": "The Role of Ice Composition and Temperature in CO$_2$ Segregation under Astrophysical Conditions",
-    "abstract": "Interstellar ice mantles in dense clouds, protostellar envelopes, and protoplanetary disks are dominated by H$_2$O with substantial contributions from CO$_2$, CO, and other volatile species. CO$_2$ can exist in both mixed and relatively pure ice environments, with the presence of pure CO$_2$ ice frequently used to infer ice thermal processing resulting in ice segregation and distillation. To better constrain the impact of ice thermal processing on the subsequent ice composition, we investigate CO$_2$ segregation from H$_2$O-rich ices by thermally annealing mixed molecular ices under ultrahigh vacuum conditions and monitoring their evolution with in situ infrared spectroscopy. We find that segregation is strongly controlled by both ice composition and temperature: the segregated fraction increases steeply with the initial CO$_2$:H$_2$O ratio, CO enhances segregation in CO$_2$-poor ternary mixtures, and segregation increases sharply between 63 and 68 K before reaching a plateau. This behavior is captured by a composition-dependent model that combines a binary CO$_2$:H$_2$O segregation baseline with a saturating volatile-driven enhancement term. These results demonstrate that the amount of pure CO$_2$ ice from ice segregation reflects the combined effects of thermal history, initial CO$_2$ abundance, and volatile matrix composition. As a consequence, the absence of pure CO$_2$ along a given line of sight does not on its own rule out thermal processing if the ice composition disfavors it. More generally, these multivariate ice experiments and accompanying analytical model are key to both predict the thermal ice evolution and to provide an interpretative key for observed ice spectra.",
-    "authors": [
-      "Michelle R. Brann",
-      "Mahesh Rajappan",
-      "Karin I. Öberg"
-    ],
-    "primary": "astro-ph.EP",
-    "cross": [
-      "astro-ph.GA",
-      "physics.chem-ph"
-    ],
-    "comment": "17 pages, 11 figures, accepted for publication in ApJ",
-    "published": "2026-12-05",
-    "updated": "2026-12-05",
-    "abs_url": "https://arxiv.org/abs/2612.09129",
-    "pdf_url": "https://arxiv.org/pdf/2612.09129",
-    "abstract_ja": "",
-    "title_ja": "天体物理学的条件下におけるCO $_2$ の分離における氷の組成と温度の役割"
-  },
-  {
-    "id": "2612.09128",
-    "version": "v1",
-    "title": "Subgrid Invariant Simulation Inference of Lyman Continuum Escape Utilizing Nebular Diagnostics",
-    "abstract": "Inferring the Lyman Continuum (LyC) escape fraction ($f_\\mathrm{esc}$) of high-redshift galaxies is crucial for identifying the sources of reionization. Because direct measurements of $f_\\mathrm{esc}$ are impossible at high redshift due to intervening neutral hydrogen in the intergalactic medium (IGM), numerous diagnostics have instead been proposed to infer $f_\\mathrm{esc}$ indirectly. Many such diagnostics have been developed using numerical simulations of galaxy formation; however, it remains unknown whether these theoretically-motivated calibrations are invariant to subgrid physics. Using MEGATRON, a suite of cosmological radiation hydrodynamics simulations of high-redshift galaxies, we aim to develop theoretical models for inferring $f_\\mathrm{esc}$ that remain invariant to the range of subgrid choices implemented in the simulation suite. Experimenting with nebular diagnostics, we find that while electron densities inferred using the [O II] 3728/3726, [S III] 33/18, and [O III] 88/52 electron density diagnostics correlate with $f_{\\rm esc}$, the relations exhibit substantial scatter. For this reason we derive non-linear multivariate models with either UV, optical, mid-infrared, or far-infrared emission lines. While these perform better, none of the models for quantitatively inferring $f_{\\rm esc}$ are robust to variations in star formation and feedback physics that vary across subgrid prescriptions. In contrast, we find that classification models separating leakers ($f_\\mathrm{esc} \\geq 0.1$) from non-leakers can be robust. Finally, we apply our classifier to 19281 galaxy spectra from the DESI survey, and find that $\\lesssim 3 \\%$ of galaxies have $f_\\mathrm{esc} \\geq 0.1$. The DESI galaxies classified as leakers tend to be low-mass, dust- and metal-poor dwarf galaxies, which motivates targeted follow-up spectroscopy to directly detect LyC leakage.",
-    "authors": [
-      "Larrance Xing",
-      "Nicholas Choustikov",
-      "Harley Katz",
-      "Taysun Kimm",
-      "Oscar Agertz",
-      "Kosei Matsumoto",
-      "Francisco Rodriguez Montero",
-      "Martin P. Rey",
-      "Richard Stiskalek"
-    ],
-    "primary": "astro-ph.GA",
-    "cross": [],
-    "comment": "",
-    "published": "2026-12-05",
-    "updated": "2026-12-05",
-    "abs_url": "https://arxiv.org/abs/2612.09128",
-    "pdf_url": "https://arxiv.org/pdf/2612.09128",
-    "abstract_ja": "",
-    "title_ja": "星雲診断法を用いたライマン連続体の脱出に関するサブグリッド不変シミュレーション推論"
-  },
-  {
-    "id": "2612.09075",
-    "version": "v1",
-    "title": "Unveiling Compact Objects with Radial Velocity and Astrometry: I. A Sample from 35 Million Radial Velocities and the {\\it Gaia} DR4 Non-Single Star Catalog",
-    "abstract": "A number of dormant compact objects in detached binaries have been discovered through radial velocity and astrometry, enabling the construction of a more complete mass distribution function for them. Recently, {\\it Gaia} DR4 released a non-single-star two-body orbit catalog containing more than 0.6 million single-lined binaries, offering an unprecedented sample for uncovering compact objects in binaries. By combining its orbital solutions with multi-epoch radial velocities from several large spectroscopic surveys, we identified 719 binaries with reliable Keplerian solutions and mass functions above $0.1\\,M_{\\odot}$. We further selected systems with a minimum mass of companion greater than $1\\,M_{\\odot}$ and a mass ratio below unity, yielding 33 newly identified high-confidence compact object candidates. Among them, two candidates have minimum masses exceeding $2\\,M_{\\odot}$, placing them in the regime of supermassive neutron stars or mass-gap black holes, while five candidates have minimum masses between $1.8\\,M_{\\odot}$ and $2\\,M_{\\odot}$, suggesting they likely host massive or supermassive neutron stars. This sample greatly increases the number of dormant compact object candidates and provides valuable targets for follow-up analysis (e.g., spectral disentangling) to confirm their nature.",
-    "authors": [
-      "Xinlin Zhao",
-      "Song Wang",
-      "Buhui Lv",
-      "Xihong Luo",
-      "Xiaohong Yang",
-      "Jifeng Liu"
-    ],
-    "primary": "astro-ph.SR",
-    "cross": [
-      "astro-ph.GA"
-    ],
-    "comment": "15 pages, 10 figures. Submitted",
-    "published": "2026-12-05",
-    "updated": "2026-12-05",
-    "abs_url": "https://arxiv.org/abs/2612.09075",
-    "pdf_url": "https://arxiv.org/pdf/2612.09075",
-    "abstract_ja": "",
-    "title_ja": "放射速度と天体測量を用いたコンパクト天体の解明：I. 3,500万件の放射速度データおよび{\\it Gaia} DR4非単一星カタログからのサンプル"
-  },
-  {
-    "id": "2612.08885",
-    "version": "v1",
-    "title": "Missing metals in the core of the Centaurus cluster",
-    "abstract": "We revisit archival Chandra ACIS-S and XMM-Newton EPIC observations of the Centaurus cluster to re-examine the Fe abundance distribution in its cool core and to compare CCD-based measurements with recent XRISM Resolve results. We derive radial abundance profiles using spectral deprojection and multi-phase plasma modelling, and test the sensitivity of the inferred metallicity structure to the adopted deprojection method, atomic database, and assumptions about the temperature structure. Both Chandra and XMM-Newton recover a strong off-centre Fe abundance peak of about $3\\,Z_\\odot$ at $r \\sim 15$ kpc. When the central spectra are modelled with deprojected two-temperature plasma models and current atomic data, the innermost Fe abundance increases to values broadly consistent with the XRISM Resolve measurement, indicating that much of the classical deep central abundance dip is caused by unresolved multi-phase structure and modelling systematics. Nevertheless, a residual central decline remains: the Fe abundance still decreases by approximately a factor of two from the off-centre peak toward the innermost few kpc. Finally, allowing the hot and cool thermal components to have independent Fe abundances suggests a possible multi-metallicity structure in the central few kpc, with a metal-rich hot phase, $Z_\\mathrm{hot} \\approx 1.6-1.7\\,Z_\\odot$, and a much lower-abundance cool phase, $Z_\\mathrm{cool} = 0.52 \\pm 0.06\\,Z_\\odot$. These results imply that the remaining abundance drop in Centaurus is likely produced by a combination of true chemical structure and residual spectroscopic biases, such as resonance scattering, rather than by a single modelling effect.",
-    "authors": [
-      "T. Plšek",
-      "A. Majumder",
-      "N. Werner",
-      "F. Mernier",
-      "A. Simionescu",
-      "L. Štofanová"
-    ],
-    "primary": "astro-ph.HE",
-    "cross": [
-      "astro-ph.CO",
-      "astro-ph.GA"
-    ],
-    "comment": "Accepted for publication in MNRAS. 14 pages, 11 figures",
-    "published": "2026-12-05",
-    "updated": "2026-12-05",
-    "abs_url": "https://arxiv.org/abs/2612.08885",
-    "pdf_url": "https://arxiv.org/pdf/2612.08885",
-    "abstract_ja": "",
-    "title_ja": "ケンタウルス座銀河団の中心部に見られない金属"
-  },
-  {
-    "id": "2612.08805",
-    "version": "v1",
-    "title": "A Re-Analysis of the WMAP Data to Determine the Detailed Characteristics of the Galactic Synchrotron Emission",
-    "abstract": "We present a re-analysis of the nine WMAP maps at 23.0, 33.0, 41.0, 61.0 and 94.0 GHz (K, Ka, Q, V, and W bands respectively) to study Galactic synchrotron emission. The maps are smoothed to a common resolution of $1^{\\circ}$ FWHM (HEALPix Nside = 512) and converted to Rayleigh-Jeans brightness temperature. After subtracting the WMAP MEM free-free template, we fit each pixel with a noise-weighted least-squares model consisting of the CMB, synchrotron emission with a fixed spectral index, and thermal dust with a fixed emissivity index of 1.7. The synchrotron and dust amplitudes are constrained to be non-negative. Repeating the fit for synchrotron spectral indices between $-2.5$ and $-3.5,$ we find that the Galactic plane $(|b| < 5^{\\circ})$ prefers $β\\approx -3.0$. Intermediate latitudes favour $-2.7$ to $-3.3$ without a clear minimum, and high latitudes do not constrain $β$. The fitted 23 GHz synchrotron amplitude is brightest in the Galactic plane, where its uncertainty and the $χ^{2}$ of the fit are also largest. It correlates with the Haslam 408 MHz map extrapolated to 23 GHz in the plane (Pearson $r \\approx 0.86$), but only weakly at higher latitudes. In contrast, it correlates strongly with the Planck Commander AME map at all latitudes ($r \\approx 0.86-0.93$). This suggests that anomalous microwave emission, which our model does not include, contributes to the fitted synchrotron amplitude.",
-    "authors": [
-      "Gimhanie V. Kehelpannala",
-      "Rhodri Evans",
-      "Moletlyani Tshipa"
-    ],
-    "primary": "astro-ph.GA",
-    "cross": [
-      "astro-ph.CO"
-    ],
-    "comment": "10 pages, 5 figures, AfAS2026 conference proceedings",
-    "published": "2026-12-05",
-    "updated": "2026-12-05",
-    "abs_url": "https://arxiv.org/abs/2612.08805",
-    "pdf_url": "https://arxiv.org/pdf/2612.08805",
-    "abstract_ja": "",
-    "title_ja": "銀河シンクロトロン放射の詳細な特性を解明するためのWMAPデータの再解析"
-  },
-  {
-    "id": "2612.08796",
-    "version": "v1",
-    "title": "Balmer Degeneracies and Paschen Diagnostics in Little Red Dots",
-    "abstract": "Broad Balmer lines in high-redshift JWST \"little red dots\" (LRDs) imply overmassive black holes if broadened by orbital motion, or lighter black holes if broadened by thermal electron scattering. Optical spectra rarely separate these scenarios because ionized cocoons, stratified virial funnels, and detached Balmer-cascade screens all produce broad wings with outwardly flattening H$α$/H$β$ decrements. Using 3D radiative transfer, multilevel hydrogen transport, and native-pixel forward modeling of 40 JWST/NIRSpec LRDs, we test these models and derive conditional Paschen diagnostics. Clumping cannot lower $4π$-averaged core escape at fixed mean optical depth, while tested off-axis cavities trade Rayleigh polarization against excessive thermal widths. Co-spatial $n=2$ H$α$ trapping broadens H$α$ past H$β$ unless the cascade screen is decoupled from the scattering core. Population width-equivalent-width statistics reject cocoons driven solely by optical-depth and temperature scatter at fixed intrinsic line-to-continuum ratio ($p=0.0002$). Viable cocoons require an independent equivalent-width parameter and restrict conditional $τ_{\\rm es}$ scatter to $\\le 0.07$ dex for pure-$τ_{\\rm es}$ variation, or $\\le 0.12$ dex with compensating $T_e$ scatter. Once regulated, ionized cocoons and virial funnels fit Balmer wings equally well at the family level. Near-infrared Paschen lines break this degeneracy: continuum-dominated ionized H I cocoons predict narrow, attenuated Pa$α$ with Pa$α$/H$α$ width ratios $\\simeq 0.7$-$0.8$ (largely censored in the free-free limit), whereas centrally stratified virial funnels yield unattenuated ratios near $1.1$ and single-pass screens give unity ratios with boosted flux. We also quantify shifts from outer-weighted virial emission, cool H$^-$ opacity, and repeated screen resonance.",
-    "authors": [
-      "Haoyu Wang"
-    ],
-    "primary": "astro-ph.GA",
-    "cross": [],
-    "comment": "24 pages, 4 figures, 3 tables. Reproduction package and forecast ensembles archived at https://github.com/NianSi-AI/lrd-paschen-degeneracies and https://doi.org/10.5281/zenodo.24860025",
-    "published": "2026-12-05",
-    "updated": "2026-12-05",
-    "abs_url": "https://arxiv.org/abs/2612.08796",
-    "pdf_url": "https://arxiv.org/pdf/2612.08796",
-    "abstract_ja": "",
-    "title_ja": "「リトル・レッド・ドット」におけるバルマー退化とパッシェン診断"
-  },
-  {
-    "id": "2612.08780",
-    "version": "v1",
-    "title": "High Resolution Imaging of AGN jets in the Lockman Hole using eMERLIN",
-    "abstract": "The identification of compact AGN core activity in the Lockman Hole remains a challenge at low radio frequencies, where many sources appear unresolved. Understanding whether these sources host active cores requires higher-resolution observations. Here we present an intermediate-resolution L-band (1.5GHz) study of the Lockman Hole using e-MERLIN observations of Cycle 16 at $\\sim200$ milliarcseconds. The Lockman Hole was previously imaged with the International LOFAR Telescope (ILT) at 150 MHz with a $\\sim300$ milliarcseconds resolution, providing the deepest low-frequency view of this field. However, approximately $88\\%$ of ILT sources remain unresolved on these scales, leaving open questions about their nature. We focus on one field and examine a radio source at RA: 10h44m41s, Dec: $+57^{\\circ}06^{\\prime}18.3^{\\prime\\prime}$. At ILT resolution, the source shows extended structure, including jet and lobe emission, but does not reveal a compact core component. In contrast, the e-MERLIN imaging resolves a bright compact core together with extended jet-like emission. The core shows a flat spectral index and a high brightness temperature ($T_{B} \\sim 10^{7}$ K), consistent with non-thermal synchrotron emission, while the extended emission shows steeper spectra, suggesting ageing of the electron population.",
-    "authors": [
-      "Tumisang Kedidimetse",
-      "Rhodri Evans",
-      "John McKean",
-      "Jack Radcliffe"
-    ],
-    "primary": "astro-ph.GA",
-    "cross": [],
-    "comment": "10 pages, 3 figures, AfAS 2026 conference proceedings",
-    "published": "2026-12-05",
-    "updated": "2026-12-05",
-    "abs_url": "https://arxiv.org/abs/2612.08780",
-    "pdf_url": "https://arxiv.org/pdf/2612.08780",
-    "abstract_ja": "",
-    "title_ja": "eMERLINを用いたロックマン・ホール内のAGNジェットの高解像度撮像"
   }
 ]
